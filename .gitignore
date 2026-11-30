@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+results/
+logs/
+models/
+.mplcache/
+*.egg-info/
+.DS_Store
+
+.vscode/
